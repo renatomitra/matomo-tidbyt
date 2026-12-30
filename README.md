@@ -4,7 +4,7 @@ Matomo App for Tidbyt
 
 **Matomo Visitors** shows today's visitors for the websites in your [Matomo](https://matomo.org) account on a Tidbyt or Tronbyt display. Each website gets its own screen with today's count, yesterday's count and a 7-day chart.
 
-![Preview with sample data](preview.gif)
+![Rendered preview with sample data](images/preview.webp)
 
 The app is in [`apps/matomovisitors`](apps/matomovisitors), the folder layout used by the [Tidbyt](https://github.com/tidbyt/community) and [Tronbyt](https://github.com/tronbyt/apps) app repositories. Its [README](apps/matomovisitors/README.md) explains the settings.
 
