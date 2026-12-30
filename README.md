@@ -34,3 +34,7 @@ pixlet push --api-token YOUR_TIDBYT_API_KEY --installation-id matomo \
 This sends the current numbers once. Run both commands on a schedule to keep the display up to date.
 
 Never commit tokens or API keys to this repository.
+
+## License
+
+[MIT](LICENSE)
