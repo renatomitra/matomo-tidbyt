@@ -1,0 +1,13 @@
+---
+id: matomo-visitors
+name: Matomo Visitors
+summary: Website visitors per site
+desc: Connect your Matomo and choose which websites to show. Each site gets its own screen with today's count, yesterday's count and a 7-day chart.
+author: Renato Mitra
+fileName: matomo_visitors.star
+packageName: matomovisitors
+recommendedInterval: 5
+category: technology
+tags:
+  - analytics
+  - website

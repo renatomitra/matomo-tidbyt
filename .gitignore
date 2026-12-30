@@ -1,0 +1,3 @@
+.starcache/
+*.env
+.DS_Store
